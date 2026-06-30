@@ -1,0 +1,6 @@
+{
+  "name": "Elets Mail Dispatch Portal",
+  "description": "Enterprise campaign intake, review, and dispatch tracking portal for Elets Technomedia with Google Sheets & Apps Script backend integration.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
